@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Usuários</title>
+    <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Lista de Usuários</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Senha</th>
+                </tr>
+            </thead>
+
+            <tbody>
+               
+               <% usuarios.forEach(usuario => { %>
+                    <tr>
+                        <td><%= usuario.nome %></td>
+                        <td><%= usuario.email %></td>
+                        <td><%= usuario.senha.slice(0 , 16) %>...</td>
+                    </tr>
+               <% }) %>
+                
+                   
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
